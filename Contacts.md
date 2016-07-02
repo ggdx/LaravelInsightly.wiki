@@ -1,4 +1,4 @@
-### Get contacts
+### Get filtered contact list
 Either all of them or you can filter by the following:
 * (str) email
 * (str) tag
