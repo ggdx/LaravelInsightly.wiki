@@ -9,10 +9,20 @@ Get contacts, either all of them or you can filter by the following:
 * (str) postcode
 * (str) country
 * (str) organization
+* (bool) brief - Basic data returned only
 * (int) skip - Number of contacts to offset
 * (int) top - Limit the number of results
 * (bool) count_total - Return the total number of contacts returned 
 
 ```php
-Insightly::getContacts(array $filter = []);
+Insightly::getFilteredContacts(array $filter = []);
+```
+
+Get a list of contacts. $args can be:
+* (bool) brief - Basic data returned only
+* (int) skip - Number of contacts to offset
+* (int) top - Limit the number of results
+* (bool) count_total - Return the total number of contacts returned 
+```php
+Insightly::getContacts(array $args = []);
 ```
