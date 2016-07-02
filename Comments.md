@@ -1,4 +1,3 @@
-## Comments
 Get a comment
 ```php
 Insightly::getComment(int $id);
