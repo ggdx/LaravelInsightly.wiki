@@ -1,0 +1,18 @@
+Get contacts, either all of them or you can filter by the following:
+* (str) email
+* (str) tag
+* (str) phone_number
+* (str) first_name
+* (str) last_name
+* (str) city
+* (str) state
+* (str) postcode
+* (str) country
+* (str) organization
+* (int) skip - Number of contacts to offset
+* (int) top - Limit the number of results
+* (bool) count_total - Return the total number of contacts returned 
+
+```php
+Insightly::getContacts(array $filter = []);
+```
