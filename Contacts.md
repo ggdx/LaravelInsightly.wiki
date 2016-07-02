@@ -34,3 +34,9 @@ Full list of `$data` arguments can be found [here](https://api.insight.ly/v2.2/#
 ```php
 Insightly::createContact(array $data = []);
 ```
+
+### Update a contact
+Use the same `$data` arguments as adding a contact but remember to use a `CONTACT_ID`.
+```php
+Insightly::updateContact(array $data = []);
+```
