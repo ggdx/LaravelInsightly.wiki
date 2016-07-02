@@ -40,3 +40,8 @@ Use the same `$data` arguments as adding a contact but remember to use a `CONTAC
 ```php
 Insightly::updateContact(array $data = []);
 ```
+### Delete a contact
+
+```php
+Insightly::deleteContact(int $id);
+```
