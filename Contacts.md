@@ -28,3 +28,9 @@ $args can be:
 ```php
 Insightly::getContacts(array $args = []);
 ```
+
+### Add a contact
+Full list of `$data` arguments can be found [here](https://api.insight.ly/v2.2/#!/Contacts/AddContact).
+```php
+Insightly::createContact(array $data = []);
+```
