@@ -1,4 +1,5 @@
-Get contacts, either all of them or you can filter by the following:
+### Get contacts
+Either all of them or you can filter by the following:
 * (str) email
 * (str) tag
 * (str) phone_number
@@ -18,7 +19,8 @@ Get contacts, either all of them or you can filter by the following:
 Insightly::getFilteredContacts(array $filter = []);
 ```
 
-Get a list of contacts. $args can be:
+### Get a list of contacts 
+$args can be:
 * (bool) brief - Basic data returned only
 * (int) skip - Number of contacts to offset
 * (int) top - Limit the number of results
