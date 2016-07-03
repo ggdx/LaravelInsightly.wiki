@@ -43,5 +43,30 @@ Insightly::updateContact(array $data = []);
 ### Delete a contact
 
 ```php
-Insightly::deleteContact(int $id);
+Insightly::deleteContact(int $contact_id);
+```
+### Get a contact's image
+
+```php
+Insightly::getContactImage(int $contact_id);
+```
+### Delete a contact's image
+
+```php
+Insightly::deleteContactImage(int $contact_id);
+```
+### Get a contact's notes
+
+```php
+Insightly::getContactNotes(int $contact_id);
+```
+### Get a contact's emails
+
+```php
+Insightly::getContactEmails(int $contact_id);
+```
+### Get a contact's tasks
+
+```php
+Insightly::getContactTasks(int $contact_id);
 ```
