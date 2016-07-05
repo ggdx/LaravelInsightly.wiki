@@ -38,7 +38,6 @@ Insightly::createEvent(array $args);
 ```
 ```JSON
 {
-  "EVENT_ID": 0,
   "TITLE": "string",
   "LOCATION": "string",
   "DETAILS": "string",
@@ -63,3 +62,15 @@ Insightly::createEvent(array $args);
 }
 ```
 
+
+### Update event
+Same `$args` as Create event above but with `"EVENT_ID":123` included in JSON object.
+```php
+Insightly::updateEvent(array $args);
+```
+
+
+### Delete event
+```php
+Insightly::deleteEvent(int $event_id);
+```
