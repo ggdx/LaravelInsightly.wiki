@@ -30,9 +30,87 @@ Insightly::getContacts(array $args = []);
 ```
 
 ### Add a contact
-Full list of `$data` arguments can be found [here](https://api.insight.ly/v2.2/#!/Contacts/AddContact).
+`$args` takes a single argument, `'apiContact' => **JSON_OBJECT**`. Expected JSON is below. 
 ```php
 Insightly::createContact(array $args = []);
+```
+```JSON
+{
+  "SALUTATION": "string",
+  "FIRST_NAME": "string",
+  "LAST_NAME": "string",
+  "BACKGROUND": "string",
+  "IMAGE_URL": "string",
+  "DEFAULT_LINKED_ORGANISATION": 0,
+  "OWNER_USER_ID": 0,
+  "DATE_CREATED_UTC": "2016-07-05T08:44:32.560Z",
+  "DATE_UPDATED_UTC": "2016-07-05T08:44:32.560Z",
+  "VISIBLE_TO": "string",
+  "VISIBLE_TEAM_ID": 0,
+  "VISIBLE_USER_IDS": "string",
+  "CUSTOMFIELDS": [
+    {
+      "CUSTOM_FIELD_ID": "string",
+      "FIELD_VALUE": {}
+    }
+  ],
+  "ADDRESSES": [
+    {
+      "ADDRESS_ID": 0,
+      "ADDRESS_TYPE": "string",
+      "STREET": "string",
+      "CITY": "string",
+      "STATE": "string",
+      "POSTCODE": "string",
+      "COUNTRY": "string"
+    }
+  ],
+  "CONTACTINFOS": [
+    {
+      "CONTACT_INFO_ID": 0,
+      "TYPE": "string",
+      "SUBTYPE": "string",
+      "LABEL": "string",
+      "DETAIL": "string"
+    }
+  ],
+  "DATES": [
+    {
+      "DATE_ID": 0,
+      "OCCASION_NAME": "string",
+      "OCCASION_DATE": "2016-07-05T08:44:32.561Z",
+      "REPEAT_YEARLY": true,
+      "CREATE_TASK_YEARLY": true
+    }
+  ],
+  "TAGS": [
+    {
+      "TAG_NAME": "string"
+    }
+  ],
+  "LINKS": [
+    {
+      "LINK_ID": 0,
+      "CONTACT_ID": 0,
+      "OPPORTUNITY_ID": 0,
+      "ORGANISATION_ID": 0,
+      "PROJECT_ID": 0,
+      "SECOND_PROJECT_ID": 0,
+      "SECOND_OPPORTUNITY_ID": 0,
+      "ROLE": "string",
+      "DETAILS": "string"
+    }
+  ],
+  "CONTACTLINKS": [
+    {
+      "CONTACT_LINK_ID": 0,
+      "FIRST_CONTACT_ID": 0,
+      "SECOND_CONTACT_ID": 0,
+      "RELATIONSHIP_ID": 0,
+      "DETAILS": "string"
+    }
+  ]
+}
 ```
 
 ### Update a contact
