@@ -32,13 +32,13 @@ Insightly::getContacts(array $args = []);
 ### Add a contact
 Full list of `$data` arguments can be found [here](https://api.insight.ly/v2.2/#!/Contacts/AddContact).
 ```php
-Insightly::createContact(array $data = []);
+Insightly::createContact(array $args = []);
 ```
 
 ### Update a contact
 Use the same `$data` arguments as adding a contact but remember to use a `CONTACT_ID`.
 ```php
-Insightly::updateContact(array $data = []);
+Insightly::updateContact(array $args = []);
 ```
 ### Delete a contact
 
