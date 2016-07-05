@@ -36,4 +36,4 @@ The only `$args` here is `apiComment`, so `$args = ['apiComment' => 'Your commen
 ```php
 Insightly::createEmailComment(int $email_id, array $args);
 ```
-####TODO: Remove reliance on array for this.
+**TODO: Remove reliance on array for this.**
