@@ -114,7 +114,7 @@ Insightly::createContact(array $args = []);
 ```
 
 ### Update a contact
-Use the same `$data` arguments as adding a contact but remember to use a `CONTACT_ID`.
+Use the same `$args` as creating a contact but include `"CONTACT_ID":123`.
 ```php
 Insightly::updateContact(array $args = []);
 ```
